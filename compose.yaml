@@ -1,0 +1,39 @@
+services:
+  app:
+    build: .
+    image: gene-atlas-evidence-lab:local
+    ports: ["127.0.0.1:${ATLAS_WEB_PORT:-8520}:8520"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      ATLAS_NETWORK_MCP: http://mcp-network:8001/mcp
+    volumes: ["atlas-data:/data"]
+    depends_on:
+      qdrant: {condition: service_started}
+      mcp-network: {condition: service_started}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8520/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  mcp-network:
+    image: gene-atlas-evidence-lab:local
+    build: .
+    command: ["python", "-m", "gene_atlas.network_mcp"]
+    environment:
+      ATLAS_DATA_DIR: /tmp/atlas
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; socket.create_connection(('127.0.0.1',8001),3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  qdrant:
+    image: qdrant/qdrant:v1.17.1
+    volumes: ["atlas-vectors:/qdrant/storage"]
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+volumes:
+  atlas-data:
+  atlas-vectors:
