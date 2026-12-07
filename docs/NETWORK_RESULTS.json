@@ -1,0 +1,42 @@
+[
+  {
+    "tool": "ensembl_lookup_gene",
+    "status": "completed",
+    "reason": null,
+    "passed": true,
+    "run_id": "6cefe5dbaf7b407aa36487eab07c8998",
+    "result_items": null
+  },
+  {
+    "tool": "ensembl_gene_phenotypes",
+    "status": "completed",
+    "reason": null,
+    "passed": true,
+    "run_id": "acf0372ec5f0406ebfdde3b3b80a3589",
+    "result_items": 30
+  },
+  {
+    "tool": "hpo_get_term",
+    "status": "completed",
+    "reason": null,
+    "passed": true,
+    "run_id": "f547bb26859d478aa6c3c14e98dcf884",
+    "result_items": null
+  },
+  {
+    "tool": "hpo_search",
+    "status": "completed",
+    "reason": null,
+    "passed": true,
+    "run_id": "66b0ebcdb82c49f08b378f83ac2e74db",
+    "result_items": null
+  },
+  {
+    "tool": "compare_hpo_ids",
+    "status": "completed",
+    "reason": null,
+    "passed": true,
+    "run_id": "044dcab167314c6fb0802f13cf663b77",
+    "result_items": null
+  }
+]

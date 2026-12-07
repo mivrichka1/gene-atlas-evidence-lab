@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "passed": true,
+  "method": "Built-in browser through cua_repl; actual UI interactions and DOM/screenshot/console inspection",
+  "viewports": [
+    "1440x1000",
+    "390x844",
+    "current in-app viewport"
+  ],
+  "chat_turns_in_same_dialog": 8,
+  "final_build_rechecks": [
+    "FBN1 comparison 0.5",
+    "empty sets: null visible in MCP card; old citation absent"
+  ],
+  "checks": [
+    "CFTR exact record and citation modal",
+    "same-chat Ensembl ID followup",
+    "both own MCP tools and Jaccard 0.5",
+    "empty sets and null remain visible",
+    "explicit HPO term with ask and approved live result",
+    "red_flag with reason/component/step and no answer cards",
+    "treatment out_of_scope",
+    "safe turn after stop",
+    "8-turn history restored after reload",
+    "threshold/top_k/obsolete toggle",
+    "build_index",
+    "manual stdio result and JSON-RPC",
+    "manual network denied then separately approved",
+    "both SKILL.md and both scripts",
+    "JSONL download",
+    "source panel toggle",
+    "new chat clears evidence; draft remains and send becomes enabled",
+    "no mobile horizontal overflow",
+    "no relevant console errors/warnings"
+  ],
+  "local_screenshots": [
+    "/tmp/atlas-qa-desktop-2026-12-07.jpg",
+    "/tmp/atlas-qa-mobile-2026-12-07.jpg"
+  ],
+  "previous_build_screenshots": [
+    "assets/atlas-chat.png",
+    "assets/atlas-mobile.png"
+  ],
+  "trace": "examples/demo-trace.jsonl",
+  "notes": "Intermediate tool failure, null display and indexing timeout defects are recorded in TEST_REPORT_RU.md; corrected behavior was rechecked."
+}
