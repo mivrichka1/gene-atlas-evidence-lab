@@ -1,0 +1,5 @@
+[
+ {"document_id":"genes","file":"gene-reference-current.md","source_name":"Ensembl; учебное сокращение","source_url":"https://rest.ensembl.org/","version":"edu-2026.1","published_year":2026,"status":"current"},
+ {"document_id":"hpo","file":"phenotype-reference-current.md","source_name":"HPO / EBI OLS; учебное сокращение","source_url":"https://www.ebi.ac.uk/ols4/ontologies/hp","version":"edu-2026.2","published_year":2026,"status":"current"},
+ {"document_id":"hpo-old","file":"phenotype-reference-previous.md","source_name":"Синтетическая предыдущая редакция учебного правила","source_url":"local:teaching-fixture","version":"edu-2026.1","published_year":2026,"status":"deprecated","superseded_by":"hpo-002"}
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "entity_type": "gene",
+    "query": "FBN1",
+    "identifier": "ENSG00000166147",
+    "name": "fibrillin 1",
+    "chunk_id": "genes-001",
+    "hpo_ids": [
+      "HP:0001166",
+      "HP:0001250"
+    ],
+    "synthetic_set": true
+  },
+  {
+    "entity_type": "gene",
+    "query": "CFTR",
+    "identifier": "ENSG00000001626",
+    "name": "CF transmembrane conductance regulator",
+    "chunk_id": "genes-002",
+    "hpo_ids": [],
+    "synthetic_set": true
+  },
+  {
+    "entity_type": "gene",
+    "query": "TP53",
+    "identifier": "ENSG00000141510",
+    "name": "tumor protein p53",
+    "chunk_id": "genes-003",
+    "hpo_ids": [],
+    "synthetic_set": true
+  },
+  {
+    "entity_type": "hpo",
+    "query": "Arachnodactyly",
+    "identifier": "HP:0001166",
+    "name": "Arachnodactyly / арахнодактилия",
+    "chunk_id": "hpo-003",
+    "aliases": [
+      "арахнодактилия"
+    ]
+  },
+  {
+    "entity_type": "hpo",
+    "query": "Seizure",
+    "identifier": "HP:0001250",
+    "name": "Seizure / судороги",
+    "chunk_id": "hpo-003",
+    "aliases": [
+      "судороги",
+      "судорога"
+    ]
+  }
+]
