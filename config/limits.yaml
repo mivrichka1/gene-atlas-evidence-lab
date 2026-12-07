@@ -1,0 +1,5 @@
+max_steps: 60
+max_llm_calls: 8
+active_seconds: 300
+approval_seconds: 900
+tool_seconds: 60

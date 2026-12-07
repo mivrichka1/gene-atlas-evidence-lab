@@ -1,0 +1,16 @@
+default: deny
+tools:
+  search: allow
+  build_index: allow
+  get_reference_record: allow
+  calculate_phenotype_overlap: allow
+  scan: allow
+  catalog: allow
+  read_skill: allow
+  run_script: allow
+  ensembl_lookup_gene: ask
+  ensembl_gene_phenotypes: ask
+  hpo_get_term: ask
+  hpo_search: ask
+  compare_hpo_ids: ask
+  open_targets_search: ask
